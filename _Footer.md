@@ -9,7 +9,7 @@ Para más información y soporte, visita nuestra página principal:
 [Gran Logia de Venezuela](https://granlogiadevenezuela.com/master/masonic/)
 
 ## Contacto del Programador
-**Nombre:** Miguel Augusto Hernández Aquino  
+**Nombre:** @hackhit  
 **Correo Electrónico:** [83knmujyb@mozmail.com](mailto:83knmujyb@mozmail.com)  
 **Teléfono:** +58 414-....088 *(Este es un número de contacto, solo tienen quienes me contacten)*
 
