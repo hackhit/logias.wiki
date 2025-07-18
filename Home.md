@@ -21,4 +21,46 @@ Si deseas contribuir, revisa nuestra [Guía de Contribución](Contributing.md).
 ## Contacto
 
 Si me quieres contactar no dudes en enviarme un correo a mi direccion 83knmujyb@mozmail.com, si requieres indicaciones para implementarlo tampoco dudes en escribirme, siempre podemos ayudarnos.
+# Bienvenido al Wiki de Logias v2.0.0
 
+![Gran Logia de Venezuela](https://www.granlogiadevenezuela.com/master/masonic/assets/img/theme/logob_yellow.png)
+
+## 🎯 Navegación Rápida
+
+| Sección | Descripción |
+|---------|-------------|
+| 🚀 [**Guía de Inicio**](Guía-de-Inicio) | Instalación y configuración inicial |
+| 🔌 [**API Reference**](API-Reference) | Documentación completa de la API RESTful |
+| 🏗️ [**Arquitectura**](Arquitectura) | Estructura del proyecto y componentes |
+| 🎨 [**Frontend**](Frontend) | Interfaz web y componentes visuales |
+| 🧪 [**Testing**](Testing) | Suite de tests y validaciones |
+| 🐳 [**Despliegue**](Despliegue) | Guías para múltiples plataformas |
+| 📊 [**Base de Datos**](Base-de-Datos) | Estructura de datos y schemas |
+| 🤝 [**Contribución**](Contribución) | Cómo contribuir al proyecto |
+| 🔧 [**Configuración**](Configuración) | Variables de entorno y settings |
+| 📈 [**Roadmap**](Roadmap) | Futuras características y versiones |
+
+---
+
+## ✨ Novedades v2.0.0
+
+- 🚀 **API RESTful completa** con 13+ endpoints
+- 🎨 **Interfaz web moderna** con Bootstrap 5
+- 📊 **Gráficos interactivos** con Chart.js
+- 🧪 **95%+ cobertura de tests** automatizados
+- 🐳 **Configuración de despliegue** multiplataforma
+- 🛡️ **Seguridad mejorada** con Helmet.js
+- ⚡ **Optimización de rendimiento** con caching
+
+---
+
+## 📖 Sobre el Proyecto
+
+Sistema integral para la gestión de **181 Logias Regulares** afiliadas a la **Gran Logia de la República de Venezuela**, preservando más de **200 años** de historia masónica.
+
+### 🏛️ Datos Históricos
+- **181 logias** documentadas y validadas
+- **24 estados** venezolanos representados  
+- **Historia desde 1810** preservada digitalmente
+- **Grandes Maestros** documentados
+- **Zonas administrativas** organizadas
